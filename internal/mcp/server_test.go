@@ -258,7 +258,7 @@ func TestShoppingListAndReference(t *testing.T) {
 	}
 
 	regions := mustCall(t, cs, "reference", map[string]any{"kind": "regions"})
-	if len(list(regions, "items")) != 65 {
+	if len(list(regions, "items")) != 66 {
 		t.Errorf("regions = %d", len(list(regions, "items")))
 	}
 	metro := mustCall(t, cs, "reference", map[string]any{"kind": "metro", "query": "авиа"})

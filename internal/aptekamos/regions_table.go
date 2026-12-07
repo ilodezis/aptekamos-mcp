@@ -33,6 +33,7 @@ var regions = []Region{
 	{ID: 117, Name: "Курганская область", Slug: "kurgan"},
 	{ID: 118, Name: "Курская область", Slug: "kursk"},
 	{ID: 119, Name: "Липецкая область", Slug: "lipeck"},
+	{ID: 120, Name: "Магаданская область", Slug: "magadanskaya-oblast"},
 	{ID: 80, Name: "Марий Эл республика", Slug: "mariyo-el"},
 	{ID: 81, Name: "Мордовия", Slug: "mordoviya"},
 	{ID: 121, Name: "Мурманская область", Slug: "murmansk"},
